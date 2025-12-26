@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="project.css">
+  <title>Projects | ResearchHub</title>
+  <style>
+    /* ===== SAME GLOBAL STYLES ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f9f9fb;
+      color: hsl(0, 0%, 13%);
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgb(209, 169, 115);
+      padding: 15px 50px;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+      color: rgb(151, 123, 89);
+    }
+
+    /* ===== PAGE HERO ===== */
+    .page-hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(rgb(180, 129, 61), rgb(58, 42, 22));
+      color: #fff;
+    }
+
+    .page-hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .page-hero p {
+      font-size: 1.2rem;
+    }
+
+    /* ===== PROJECT SECTION ===== */
+    .projects {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .projects h2 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+
+    .project-grid {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .project-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      width: 280px;
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card h3 {
+      color: rgb(156, 92, 8);
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+
+    .status {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .active {
+      color: green;
+    }
+
+    .completed {
+      color: rgb(165, 96, 5);
+    }
+
+    .project-card button {
+      background-color: rgb(134, 84, 18);
+      color: #fff;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .project-card button:hover {
+      background-color: rgb(160, 116, 59);
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: rgb(211, 155, 83);
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h2 class="logo">ResearchHub</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="project.html">Projects</a>
+      <a href="Reserch.html">Researchers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Research Projects</h1>
+    <p>Explore ongoing and completed academic research projects</p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+    <h2>Our Projects</h2>
+
+    <div class="project-grid">
+
+      <div class="project-card">
+        <h3>AI in Healthcare</h3>
+        <p>Using artificial intelligence to improve diagnosis and patient care.</p>
+        <div class="status active">Status: Active</div>
+        <button>View Project</button>
+      </div>
+
+      <div class="project-card">
+        <h3>Data Science Analytics</h3>
+        <p>Extracting insights from large datasets for smarter decisions.</p>
+        <div class="status active">Status: Active</div>
+        <button>View Project</button>
+      </div>
+
+      <div class="project-card">
+        <h3>Machine Learning Models</h3>
+        <p>Design and evaluation of ML algorithms for real-world problems.</p>
+        <div class="status completed">Status: Completed</div>
+        <button>View Report</button>
+      </div>
+
+      <div class="project-card">
+        <h3>Cybersecurity Research</h3>
+        <p>Improving system security through cryptography and threat analysis.</p>
+        <div class="status active">Status: Active</div>
+        <button>View Project</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>©️ 2025 ResearchHub | Empowering Academic Collaboration</p>
+  </footer>
+
+</body>
+</html>

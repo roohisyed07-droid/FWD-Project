@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResearchHub | Home</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f9f9fb;
+      color: #222;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgb(209, 169, 115);
+      padding: 15px 50px;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: rgb(151, 123, 89);
+      text-decoration: underline;
+    }
+
+    /* ===== HERO SPLIT SECTION ===== */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 60px;
+      background: linear-gradient(rgb(180, 129, 61), rgb(58, 42, 22));
+      color: #fff;
+    }
+
+    .hero-text {
+      width: 55%;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .hero-text button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+      margin-right: 10px;
+    }
+
+    .btn-primary {
+      background-color: rgb(134, 84, 18);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      border: 1px solid #fff;
+      color: #fff;
+    }
+
+    .hero-text button:hover {
+      background-color: rgb(158, 115, 58);
+    }
+
+    .hero-image {
+      width: 40%;
+    }
+
+    .hero-image img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    /* ===== HOW IT WORKS ===== */
+    .steps {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .steps h2 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+
+    .step-grid {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .step-card {
+      background: #fff;
+      width: 260px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .step-card h3 {
+      color: rgb(156, 92, 8);
+      margin-bottom: 10px;
+    }
+
+    /* ===== HIGHLIGHT SECTION ===== */
+    .highlight {
+      background-color: #eef3f8;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .highlight h2 {
+      margin-bottom: 30px;
+    }
+
+    .highlight p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    /* ===== ROLE SHOWCASE ===== */
+    .roles {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .role-grid {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    .role-card {
+      background: #fff;
+      width: 280px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .role-card h3 {
+      color: rgb(165, 96, 5);
+      margin-bottom: 10px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: rgb(211, 155, 83);
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h2 class="logo">ResearchHub</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="project.html">Projects</a>
+      <a href="Reserch.html">Researchers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO (NEW LAYOUT) -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Advance Research Through Collaboration</h1>
+      <p>
+        ResearchHub connects scholars, simplifies project management,
+        and enables seamless academic collaboration across institutions.
+      </p>
+      <button class="btn-primary">Start Collaborating</button>
+      <button class="btn-secondary">Explore Projects</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80">
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="steps">
+    <h2>How ResearchHub Works</h2>
+    <div class="step-grid">
+      <div class="step-card">
+        <h3>Create Projects</h3>
+        <p>Initiate research projects and define goals and milestones.</p>
+      </div>
+      <div class="step-card">
+        <h3>Collaborate</h3>
+        <p>Invite researchers and collaborate using shared tools.</p>
+      </div>
+      <div class="step-card">
+        <h3>Publish Outcomes</h3>
+        <p>Track progress and prepare results for publication.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHT -->
+  <section class="highlight">
+    <h2>Built for Academic Excellence</h2>
+    <p>
+      Designed specifically for universities and research institutions,
+      ResearchHub provides a secure, efficient, and collaborative environment
+      for academic innovation.
+    </p>
+  </section>
+
+  <!-- ROLES -->
+  <section class="roles">
+    <h2>User Roles</h2>
+    <div class="role-grid">
+      <div class="role-card">
+        <h3>Admin</h3>
+        <p>Oversee projects, manage users, and ensure collaboration flow.</p>
+      </div>
+      <div class="role-card">
+        <h3>Researcher</h3>
+        <p>Collaborate, share resources, and track research progress.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>©️ 2025 ResearchHub | Empowering Academic Collaboration</p>
+  </footer>
+
+</body>
+</html>

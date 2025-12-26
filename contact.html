@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | ResearchHub</title>
+  <link rel="stylesheet" href="contact.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f9f9fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgb(209, 169, 115);
+      padding: 15px 50px;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+      color: rgb(151, 123, 89);
+    }
+
+    .auth-buttons button {
+      margin-left: 10px;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: #fff;
+      color: black;
+    }
+
+    .signup-btn {
+      background: rgb(150, 95, 24);
+      color: #fff;
+    }
+    button:hover{
+    background-color:rgb(160, 116, 59);
+}
+
+    .contact {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .contact h1 {
+      text-align: center;
+      color: rgb(156, 92, 8);
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+    }
+
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+    }
+
+    /* Contact Form */
+    form {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      flex: 1;
+      min-width: 320px;
+      max-width: 500px;
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #492a07;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    form button {
+      background-color: rgb(150, 95, 24);
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    form button:hover {
+      background-color: rgb(228, 194, 150);
+    }
+
+    /* Contact Info */
+    .contact-info {
+      flex: 1;
+      min-width: 300px;
+      background-color: whitesmoke;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-info h2 {
+      color: rgb(150, 95, 24);
+      margin-bottom: 15px;
+    }
+
+    .contact-info p {
+      margin-bottom: 10px;
+    }
+
+    .contact-info strong {
+      color: rgb(150, 95, 24);
+    }
+
+    /* Footer */
+    footer {
+      background-color: rgb(211, 155, 83);
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+    }
+  </style>
+  </head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h2 class="logo">ResearchHub</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="project.html">Projects</a>
+      <a href="Reserch.html">Researchers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="auth-buttons">
+      <button class="login-btn">Login</button>
+      <button class="signup-btn">Sign Up</button>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you! Whether you have a question, suggestion, or feedback — feel free to reach out.</p>
+
+    <div class="contact-container">
+      
+      <!-- Contact Form -->
+      <form action="#" method="post">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p><strong>Email:</strong> username@gmail.com</p>
+        <p><strong>Phone:</strong> +91 **********</p>
+        <p><strong>Address:</strong><br>
+          ResearchHub Collaboration Center<br>
+          Innovation Park, Bengaluru, India
+        </p>
+        <p><strong>Working Hours:</strong><br>
+          Monday – Friday: 9:00 AM – 6:00 PM
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>©️ 2025 ResearchHub | Empowering Academic Collaboration</p>
+  </footer>
+
+</body>
+</html>

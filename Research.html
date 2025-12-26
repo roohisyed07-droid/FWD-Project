@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Project Page</title>
+  <link rel="stylesheet" href="Reserch.css">
+  <style>
+    
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color:rgb(230, 186, 128);
+      color: white;
+      padding: 15px;
+      text-align: left;
+      display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(209, 169, 115);
+  
+ color: #fff;
+    }
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav a {
+  margin: 0 15px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+   transition: color 0.3s;
+
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: rgb(151, 123, 89);
+}
+
+.auth-buttons button {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.login-btn {
+  background: #fff;
+  color: black;
+}
+
+.signup-btn {
+  background: rgb(150, 95, 24);
+  color: #fff;
+}
+button:hover{
+    background-color:rgb(160, 116, 59);
+}
+    .container {
+      width: 80%;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    h2 {
+      color: rgb(134, 81, 11);
+    }
+    .upload-section {
+      background: #f0f0f0;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    input[type="file"] {
+      margin: 10px 0;
+    }
+    button {
+      background-color: rgb(150, 95, 24);
+      color: white;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: rgb(196, 150, 89);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border-bottom: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background-color: rgb(194, 119, 22);
+      color: white;
+    }
+    tr:hover {
+      background-color: #f5f5f5;
+    }
+    a {
+      color: #4b0082;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1> Research Collaboration </h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="project.html">Projects</a>
+      <a href="Reserch.html">Researchers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="auth-buttons">
+      <button class="login-btn">Login</button>
+      <button class="signup-btn">Sign Up</button>
+    </div>
+  </header>
+
+<div class="container">
+  <h2>Project: AI-Based Disease Prediction</h2>
+  <p><strong>Team Members:</strong> Dr. Bhoomika, Dr. Uma maheswari, Dr. SYEDA ROOHI</p>
+  <p><strong>Description:</strong> This project aims to use machine learning algorithms to predict diseases based on patient data.</p>
+
+  <div class="upload-section">
+    <h3>Upload Research Files</h3>
+    <form action="upload.php" method="POST" enctype="multipart/form-data">
+      <input type="file" name="file" required>
+      <button type="submit" name="upload">Upload File</button>
+    </form>
+  </div>
+
+  <h3>Shared Documents</h3>
+  <table>
+    <tr>
+      <th>File Name</th>
+      <th>Uploaded By</th>
+      <th>Date</th>
+      <th>Download</th>
+    </tr>
+
+    <?php
+      // Database connection
+      $conn = new mysqli("localhost", "root", "", "research_platform");
+
+      if ($conn->connect_error) {
+        die("Connection failed: " . $conn->connect_error);
+      }
+
+      $sql = "SELECT * FROM uploads ORDER BY upload_time DESC";
+      $result = $conn->query($sql);
+
+      if ($result->num_rows > 0) {
+        while($row = $result->fetch_assoc()) {
+          echo "<tr>
+                  <td>"'file_name"</td>
+                  <td>"uploaded_by"</td>
+                  <td>"upload_time"</td>
+                  <td><a href='uploads/".$row['file_name']."' download>Download</a></td>
+                </tr>";
+        }
+      } else {
+        echo "<tr><td colspan='4'>No files uploaded yet.</td></tr>";
+      }
+
+      $conn->close();
+    ?>
+  </table>
+</div>
+
+</body>
+</html>

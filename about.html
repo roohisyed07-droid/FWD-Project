@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | ResearchHub</title>
+  <link rel="stylesheet" href="about.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f9f9fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgb(223, 179, 123);
+      padding: 15px 50px;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+      color: rgb(151, 123, 89);
+    }
+
+    .auth-buttons button {
+      margin-left: 10px;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      background: #fff;
+      color: rgb(139, 83, 8);
+    }
+
+    .signup-btn {
+      background:  rgb(150, 95, 24);
+      color: #fff;
+    }
+    button:hover{
+    background-color:rgb(160, 116, 59);
+}
+
+   
+    .about {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about h1 {
+      font-size: 2.2rem;
+      color: rgb(156, 92, 8);
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      text-align: justify;
+    }
+
+    .mission {
+      background-color: whitesmoke;
+      padding: 40px 20px;
+      margin-top: 40px;
+      border-radius: 10px;
+    }
+
+    .mission h2 {
+      color: rgb(156, 92, 8);
+      margin-bottom: 15px;
+    }
+
+    
+    .team {
+      padding: 50px 20px;
+    }
+
+    .team h2 {
+      text-align: center;
+      color: rgb(156, 92, 8);
+      margin-bottom: 30px;
+    }
+
+    .team-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .team-member {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 20px;
+    }
+
+    .team-member img {
+      width: 100%;
+      height: 220px;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .team-member h3 {
+      color: rgb(156, 92, 8);
+      margin-bottom: 5px;
+    }
+
+    .team-member p {
+      font-size: 0.95rem;
+    }
+
+    
+    footer {
+      background-color: rgb(165, 122, 67);
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+    footer a{
+      color: #f9f9fb;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+<header>
+    <h2 class="logo">ResearchHub</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="project.html">Projects</a>
+      <a href="Reserch.html">Researchers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="auth-buttons">
+      <button class="login-btn">Login</button>
+      <button class="signup-btn">Sign Up</button>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <h1>About ResearchHub</h1>
+    <p>
+      ResearchHub is a web-based platform designed to bring academic researchers together for 
+      seamless collaboration. We understand the challenges faced by research teams in managing 
+      projects, sharing documents, and maintaining effective communication across institutions.
+    </p>
+    <p>
+      Our mission is to simplify the research process by offering a centralized digital space 
+      where administrators and researchers can plan, share, and work together efficiently. 
+      Whether it’s managing project milestones or sharing important findings, ResearchHub 
+      helps bridge the gap between innovation and collaboration.
+    </p>
+
+    <div class="mission">
+      <h2>Our Mission</h2>
+      <p>
+        To empower academic collaboration through a modern, secure, and user-friendly platform 
+        that connects researchers globally and accelerates the creation of knowledge.
+      </p>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team">
+    <h2>Meet Our Team</h2>
+    <div class="team-grid">
+      <div class="team-member">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Team Member">
+        <h3>Dr. Bhoomika</h3>
+        <p>Founder & Project Lead</p>
+      </div>
+
+      <div class="team-member">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Team Member">
+        <h3>Uma maheswari</h3>
+        <p>Full Stack Developer</p>
+      </div>
+
+      <div class="team-member">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+        <h3>SYEDA ROOHI</h3>
+        <p>UI/UX Designer</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <a href="Project.html">Home</a>
+    <p>©️ 2025 ResearchHub | Empowering Academic Collaboration</p>
+  </footer>
+
+</body>
+</html>
